@@ -2,6 +2,8 @@
 
 **Sítio dos Phrasal Verbs**
 
+🎮 **Jogue agora:** https://thalissonforte.github.io/english-learning-island/
+
 Um jogo web para treinar todo dia os phrasal verbs mais usados do inglês. Cada verbo vira uma planta num sítio em 3D, numa ilha flutuante: quando você lembra do verbo, a planta cresce, e quando esquece, ela murcha. A ideia é que voltar todo dia para cuidar do sítio seja a mesma coisa que revisar o vocabulário.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?logo=typescript&logoColor=white)
